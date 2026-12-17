@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barangay Alu Layag-Layag Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage" class="login-page">
+  <div class="login-box">
+    <img id="loginLogo" class="logo hidden" alt="Barangay Logo">
+    <div id="loginPlaceholder" class="logo-placeholder">AL</div>
+    <h2>BARANGAY ALU LAYAG-LAYAG</h2>
+    <p>Management System</p>
+    <form id="loginForm">
+      <label>Username</label>
+      <input id="username" required placeholder="Enter username">
+      <label>Password</label>
+      <input id="password" type="password" required placeholder="Enter password">
+      <button class="btn primary full">LOGIN</button>
+      <p id="loginError" class="error"></p>
+    </form>
+  </div>
+</div>
+
+<div id="system" class="layout hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <img id="sideLogo" class="side-logo hidden" alt="">
+      <div id="sidePlaceholder" class="side-placeholder">AL</div>
+      <div><b>BARANGAY ALU</b><small>LAYAG-LAYAG</small></div>
+    </div>
+    <nav>
+      <button data-page="dashboard" class="nav active">▦ Dashboard</button>
+      <button data-page="residents" class="nav">♙ Residents</button>
+      <button data-page="requests" class="nav">▤ Certificate Requests</button>
+      <button data-page="certificates" class="nav">▧ Certificates</button>
+      <button data-page="purok" class="nav">⌂ Purok Management</button>
+      <button data-page="officials" class="nav">♟ Barangay Officials</button>
+      <button data-page="reports" class="nav">▥ Reports</button>
+      <button data-page="announcements" class="nav">⚑ Announcements</button>
+      <button data-page="settings" class="nav">⚙ Settings</button>
+    </nav>
+    <button id="logout" class="logout">↪ Logout</button>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="menu">☰</button>
+      <b>Barangay Alu Layag-Layag Management System</b>
+      <span class="admin">● Administrator</span>
+    </header>
+    <div class="content">
+      <div class="welcome">
+        <div><small>BARANGAY ADMINISTRATION</small>
+          <h1 id="pageTitle">Welcome Back, Admin!</h1>
+          <p id="pageDescription">Together for a progressive and peaceful barangay.</p>
+        </div>
+        <span id="today"></span>
+      </div>
+      <div id="pageContent"></div>
+      <footer>© 2026 Barangay Alu Layag-Layag Management System</footer>
+    </div>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 id="modalTitle">Add Record</h2>
+      <button id="closeModal">✕</button>
+    </div>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
